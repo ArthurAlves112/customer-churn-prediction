@@ -2,6 +2,8 @@
 
 A machine learning dashboard that finds which telecom customers are likely to leave, explains why, and suggests what to do about it.
 
+**[Open the live demo](https://customer-churn-prediction-fektyxak4joqnbnvmxwhfm.streamlit.app)**
+
 **Python · scikit-learn · Streamlit · Plotly**
 
 ![Overview page](docs/screenshots/overview.png)
